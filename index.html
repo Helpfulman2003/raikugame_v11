@@ -2,41 +2,60 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Russo One">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="bejeweled.css">
-
-    <title>!Bejeweled</title>
-
+    <title>RAIKU Prismora</title>
   </head>
   <body>
+    <div class="app-container">
+      <div class="game-content">
+        <header>
+          <h1 id="title">RAIKU Prismora</h1>
+        </header>
+        
+        <main id="game-body">
+          <aside id="stats-panel" class="glass-panel">
+            <div class="stat-item">
+              <span class="label">SCORE</span>
+              <h2 id="score">0</h2>
+            </div>
+            <div class="stat-item">
+              <span class="label">TIME</span>
+              <h2 id="timer-val">60</h2>
+            </div>
+            <div class="stat-item">
+              <span class="label">LEVEL</span>
+              <h3 id="level">1</h3>
+            </div>
+            <div class="stat-item">
+              <span class="label">HIGH SCORE</span>
+              <h3 id="highscore">0</h3>
+            </div>
+            
+            <div class="controls">
+              <button id="new" class="btn-primary">NEW GAME</button>
+              <button id="hint" class="btn-secondary">HINT</button>
+              <button id="quit" class="btn-danger">QUIT</button>
+            </div>
+          </aside>
 
-    <h1 id="title">!Bejeweled</h1>
-    
-    <p>Press New Game to Start</p>
-
-    <div id="body">
-
-      <div id="writing">
-        <h2 id="score">Score: </h2>
-        <h3 id="level">Level: </h3>
-        <h3 id="highscore">High Score: </h3>
-        <button id="new">New Game</button>
-        <button id="hint">Hint</button>
-        <button id="quit">Quit Game</button>
+          <section id="game-area">
+            <div id="progress-container">
+              <div id="goal-info">GOAL: <span id="goal">100</span></div>
+              <div id="progress">
+                <div id="bar"></div>
+              </div>
+            </div>
+            <div class="canvas-wrapper glass-panel">
+              <canvas id="mycanvas" width="800" height="800"></canvas>
+            </div>
+          </section>
+        </main>
       </div>
-
-      <div id="left">
-        <p id="goal">100</p>
-        <div id="progress" style="height:250px">
-          <div id="bar" style="height:100%"></div>
-        </div>
-      </div>
-
-      <canvas id="mycanvas" width="320" height="320"></canvas>
-
     </div>
-    
-    <script src="bejeweled.js"></script>
 
+    <script src="bejeweled.js"></script>
   </body>
 </html>
+
